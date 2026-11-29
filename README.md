@@ -9,17 +9,17 @@
 ## Архитектура проекта
 
 ```text
-├── .github/
-│   ├── ISSUE_TEMPLATE/        # Шаблоны задач (Bug / Feature)
-│   ├── workflows/ci.yml       # CI-конвейер (Pylint + Pytest)
-│   └── PULL_REQUEST_TEMPLATE.md
-├── src/
-│   └── toc_generator.py       # Основная логика парсинга и генерации ToC
-├── tests/
-│   └── test_toc_generator.py  # Модульные тесты (pytest)
-├── .pre-commit-config.yaml    # Хуки проверки стиля перед коммитом
-├── requirements.txt           # Зависимости проекта
-└── README.md
+ .github/
+   ISSUE_TEMPLATE/        # Шаблоны задач (Bug / Feature)
+       workflows/ci.yml       # CI-конвейер (Pylint + Pytest)
+    PULL_REQUEST_TEMPLATE.md
+ src/
+    toc_generator.py       # Основная логика парсинга и генерации ToC
+ tests/
+    test_toc_generator.py  # Модульные тесты (pytest)
+ .pre-commit-config.yaml    # Хуки проверки стиля перед коммитом
+ requirements.txt           # Зависимости проекта
+ README.md
 ```
 
 ## Установка и запуск
