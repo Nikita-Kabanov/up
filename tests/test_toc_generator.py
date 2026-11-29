@@ -1,3 +1,4 @@
+"""Модуль для генерации оглавления Markdown."""
 import pytest
 from src.toc_generator import MarkdownTocParser
 

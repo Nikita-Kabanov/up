@@ -1,3 +1,4 @@
+"""Модуль для генерации оглавления Markdown."""
 import re
 from dataclasses import dataclass
 from typing import List
