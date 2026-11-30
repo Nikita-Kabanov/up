@@ -6,6 +6,7 @@ from typing import List
 
 @dataclass
 class Heading:
+    """Модель заголовка документа Markdown."""
     level: int
     title: str
     anchor: str
@@ -21,7 +22,7 @@ class MarkdownTocParser:
     def slugify(text: str) -> str:
         """Преобразует текст заголовка в GitHub-совместимый якорь."""
         slug = text.lower().strip()
-        slug = re.sub(r"[^\w\s\-а-яё]", "", slug)
+        slug = re.sub(r"[^\w\s\-]", "", slug)
         slug = re.sub(r"\s+", "-", slug)
         return slug
 
